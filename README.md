@@ -2,97 +2,107 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**Fly the ball, catch the three-wire.**
-A 3D carrier-landing game in one HTML file: a moving, angled deck, a working lens, four arresting wires, and an LSO who grades every pass.
+**Land a jet on an aircraft carrier. Call the ball, catch the three-wire, and see what the LSO thinks of your pass.**
 
-![Cockpit view at 0.11 nm: the HUD flight path marker on the landing area, ball centred on the lens repeater, AoA indexer on-speed](docs/cockpit.png)
+![Your view on short final: the ship ahead, the HUD on the deck, the ball centred](docs/cockpit.png)
 
 ## Quick start
 
 1. Download **`Carrier_Trap.html`**.
-2. Open it in Chrome, Edge or Firefox on a desktop or laptop.
-3. Click **Watch a demo pass** to see one flown, then **Fly**.
+2. Open it in Chrome, Edge or Firefox on a computer.
+3. Click **Watch a demo pass** to see a landing done right.
+4. Click **Fly**.
 
-You don't install anything and you don't need internet. It's one self-contained file that makes no network requests, so it works offline and on locked-down machines. You need a keyboard or a gamepad; there are no touch controls.
+Nothing to install and no internet needed. Use a keyboard or a gamepad.
 
-## How it plays
+## Your first landing
 
-You start in the groove at 0.9 nm, on-speed and on glideslope, with a ship that won't hold still. The carrier steams at 25 kt into a 5 kt wind, so there's 30 kt over the deck. The landing area is angled 9° to port, so the centreline keeps sliding right the whole way down. Keep the ball centred, hold on-speed, keep correcting for lineup, and fly it into the deck without flaring.
+You start lined up behind the ship, already on the right path and speed. Your job is to keep it that way all the way to the deck.
 
-- **The lens.** An IFLOLS on the port sponson: amber ball, green datum, red low cells and flashing wave-off lights. The glideslope is space-stabilised at 3.5° and aimed so the hook lands between the 2- and 3-wire.
-- **The jet.** On-speed is 8.1° AoA at about 134 kt and 650 fpm down. There's engine spool lag, so power calls are urgent. The fly-by-wire holds attitude when you let go of the stick. **Auto-throttle (ATC)** can hold on-speed for you.
-- **The ship.** The airwake ("burble") pulls you down just aft of the ramp. In moderate and rough seas there are gusts and the deck pitches and heaves.
-- **The wires.** Four cross-deck pendants with a 340 ft runout. Miss them and it's a **bolter**: you're already at MIL, so rotate and fly away.
-- **The LSO.** Voice calls ("Power", "Right for lineup", "You're high", "Wave off, wave off!"), the ball call and the "Roger ball" reply. Unsafe passes get waved off. Landing after a wave-off is a Cut.
+1. **Call the ball.** When the lens box in the corner says **CALL THE BALL**, press **B**. The LSO answers "Roger ball."
+2. **Keep the ball centred.** The lens on the left side of the deck has a row of green lights and an orange ball. Ball above the green lights: you're high, so ease off the throttle. Ball below: you're low, so add throttle. A **red** ball means add power *now*.
+3. **Stay on speed.** Watch the light on the left of your view. An orange circle means you're on speed. A green **V** means you're slow: lower the nose a hair. A red **^** means you're fast: raise it a hair.
+4. **Stay on the centreline.** The ship is moving away from you, and the deck is angled, so the stripe keeps drifting right. Keep nudging right.
+5. **Don't flare.** Fly it straight into the deck. Your hook catches a wire and stops you in about 350 feet.
 
-![LSO platform view of the jet at the ramp, gear and hook down](docs/lso.png)
+Miss every wire and you've **boltered**. You're already at full power, so pull up, go around and try again.
 
-![Arrested landing: hook in the wire, the cross-deck pendant pulled into a V, tyre marks on the deck](docs/trap.png)
+If you can't manage the throttle yet, switch **Throttle** to **Auto** in the menu (or press **T**) and just steer.
 
-## The LSO debrief
+![The jet in the wire, stopped on deck](docs/trap.png)
 
-Every pass gets a grade, a wire, and a comment in LSO shorthand, like `(LO)X  LULIC  #3`. You also get glideslope and lineup traces split into the four groove segments, X, IM, IC and AR (start, middle, in close, at the ramp). Then touchdown sink rate, groove time, hook-over-ramp clearance, and arrestment g and runout.
+## Listen to the LSO
 
-![LSO debrief for a perfect 3-wire pass: grade, ball and lineup traces by groove segment, and touchdown statistics](docs/debrief.png)
+The Landing Signal Officer is on the deck watching your approach and talking you down:
+
+| Call | What to do |
+|---|---|
+| "You're low" / "Power" | Add throttle |
+| "You're high" | Ease off the throttle |
+| "Right for lineup" | Move right |
+| "Come left" | Move left |
+| "You're fast" / "You're slow" | Nose up a little / nose down a little |
+| "Wave off, wave off!" | Full power, climb away. This isn't optional |
+
+## Your grade
+
+After every pass the LSO grades you, tells you which wire you caught, and shows how you flew it, with a line for each part of the approach.
+
+![LSO debrief for a perfect 3-wire pass](docs/debrief.png)
 
 | Grade | Meaning | Points |
 |---|---|---|
 | <u>OK</u> | Perfect pass | 5 |
-| OK | Reasonable deviations, good corrections | 4 |
+| OK | Good pass | 4 |
 | (OK) | Fair | 3 |
 | B | Bolter | 2.5 |
 | — | No grade | 2 |
-| WO | Wave-off | 1 |
+| WO | Waved off | 1 |
 | C | Cut: unsafe | 0 |
 
-Passes go on the **greenie board**, with your landing grade, boarding rate and 3-wire count.
+Every pass goes on your **greenie board**. Go for a row of green and the 3-wire every time.
 
-## Setup options
+The LSO's notes use shorthand. **LO** low, **H** high, **F** fast, **SLO** slow, **LUL**/**LUR** lined up left/right. Then where it happened: **X** at the start, **IM** in the middle, **IC** in close, **AR** at the ramp. `(LO)IC` means a little low in close; underlined means a lot.
 
-| Option | Choices |
-|---|---|
-| Time | Day · Dusk · Night (edge and centreline lights, the drop line, the moon on the water) |
-| Sea state | Calm · Moderate · Rough |
-| Start | In the groove (0.9 nm) · Straight-in from 3 nm · Abeam at 600 ft for a Case I 180° turn |
-| Throttle | Manual · Auto (ATC) |
-| Aids | Lens repeater · ICLS needles · Auto-MIL and bolter rotate |
-| Sound | Effects · LSO voice |
+## Make it harder
 
-![Night approach from the cockpit: landing-area edge and centreline lights, the drop line down the stern, the lens on the port side](docs/night.png)
+When you can catch the 3-wire in daylight, change the setup in the menu:
+
+- **Night:** just the deck lights and the lens out of the darkness.
+- **Rough seas:** the deck heaves up and down and the wind gusts.
+- **Straight-in from 3 miles:** a longer approach to get stable.
+- **Abeam:** start beside the ship and fly the 180° turn to line up yourself. Hold **Space** to keep your eyes on the ship.
+- **Manual throttle and no helpers:** turn off the lens repeater and auto-throttle and fly it like the real thing.
+
+![Night approach](docs/night.png)
 
 ## Controls
 
 | Key | Does |
 |---|---|
-| W / S or ↑ / ↓ | Pitch (stick forward = nose down) |
-| A / D or ← / → | Roll |
+| W / S or ↑ / ↓ | Nose down / nose up |
+| A / D or ← / → | Roll left / right |
 | Q / E | Rudder |
-| Shift | Fine control (hold) |
-| R / F, mouse wheel, PgUp / PgDn | Throttle |
+| Shift (hold) | Finer control |
+| R / F or mouse wheel | Throttle up / down |
 | T | Auto-throttle on/off |
 | B | Call the ball |
 | H / G | Hook / gear |
-| C, 1, 2, 3 | Views: cycle · cockpit · chase (drag to orbit) · LSO platform |
-| Mouse drag, Space | Look around the cockpit · padlock the ship (hold) |
-| Esc or P / N | Pause / restart the pass |
+| C or 1, 2, 3 | Cockpit, chase or LSO view |
+| Mouse drag / Space | Look around / keep your eyes on the ship |
+| Esc / N | Pause / restart the pass |
 | M | Sound on/off |
 
-**Gamepad:** left stick is the stick, triggers are the throttle. A calls the ball, B is the hook, X changes view, Y is ATC, Start pauses.
+**Gamepad:** left stick flies, triggers are the throttle. **A** calls the ball, **B** is the hook, **X** changes the view, **Y** is auto-throttle, **Start** pauses.
 
-## Good to know
+## Tips
 
-- **Sound:** browsers only allow audio after you interact with the page, so the engine and LSO start when you click Fly or the demo. The LSO voice uses your system's speech engine, so it sounds different on Windows, macOS and Linux. **M** mutes everything.
-- **Your board and settings** are saved in the browser on your machine. Some embedded preview windows block saving and gamepads. The game still runs there, but open the file directly for the full experience.
-- **Built with** a trimmed copy of [three.js](https://threejs.org) inside the file. Everything else is generated in code: the carrier, the jet, the ocean, the sky, the wake, the deck markings and the sounds.
-
-## Accuracy
-
-This is a game. The numbers are chosen to make the approach feel right: a generic carrier fighter on a large-deck, angled-deck carrier. They are not NATOPS values, and the game is not a training device. The ship, its hull number and the side numbers are fictional.
+- Small corrections, early. The jet holds whatever attitude you leave it in.
+- Throttle changes take a second to spool up. Add power *before* you need it.
+- Fly the ball, not the deck. If the ball is centred, you're going to catch a wire.
+- Bad pass? Press **N** and go again.
+- Sound starts when you click **Fly**. Turn it up: the LSO is worth hearing.
 
 ## Credits and license
 
-Created by **Kyle Tucker**.
-
-Released under the [MIT License](LICENSE). You're free to use, copy, change and share it, as long as the copyright notice stays with it.
-
-Includes [three.js](https://threejs.org) © 2010-2026 three.js authors, also MIT. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Created by **Kyle Tucker**. Released under the [MIT License](LICENSE). Includes [three.js](https://threejs.org), also MIT; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
