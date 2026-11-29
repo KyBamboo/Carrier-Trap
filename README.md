@@ -93,4 +93,6 @@ This is a game. The numbers are chosen to make the approach feel right: a generi
 
 Created by **Kyle Tucker**.
 
-Released under the [MIT License](LICENSE). You're free to use, copy, change and share it, as long as the copyright notice stays with it. Includes three.js, © Three.js Authors, MIT.
+Released under the [MIT License](LICENSE). You're free to use, copy, change and share it, as long as the copyright notice stays with it.
+
+Includes [three.js](https://threejs.org) © 2010-2026 three.js authors, also MIT. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
