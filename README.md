@@ -9,7 +9,9 @@ A 3D carrier-landing game in one HTML file: a moving, angled deck, a working len
 
 ## Quick start
 
-1. Download **`Carrier_Trap.html`**.
+**[▶ Play in your browser](https://kybamboo.github.io/Carrier-Trap/)**, or play offline:
+
+1. Download **`index.html`**. Rename it if you like, for example to `Carrier_Trap.html`.
 2. Open it in Chrome, Edge or Firefox on a desktop or laptop.
 3. Click **Watch a demo pass** to see one flown, then **Fly**.
 
